@@ -15,7 +15,7 @@ _function_ **new**(key, **kwargs):
     - 5 (OFB)
     - 6 (CTR) - Buggy
     
-    Number 4 is the OpenPGP format, it is not used (see more at [PEP 272](
+    Number 4 is the OpenPGP format, it is not used (see more at [PEP 272](https://python.org/dev/peps/pep-0272/)
   - _IV_ - **string**, must have a length of one block (8), needed with CBC and CFB, optional with OFB, if not given in CBC/CFB, raises a value error
   - _counter_ - **callable function/object**, the counter function for CTR, must return a _number_ (**int** or **long**
 
