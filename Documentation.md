@@ -37,7 +37,7 @@ _function_ **new**(key, **kwargs):
   - _rounds_ - **int** or **long**, rounds for the cipher; more rounds = more security = more slowness; 2 rounds = 1 cycle
 
 
-## The XTECipher object
+## The XTEACipher object
 
 _class_ **XTEACipher**(object):
 
