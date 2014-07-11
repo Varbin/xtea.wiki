@@ -78,10 +78,13 @@ _function_ **longToString**(n):
 
 ## Constants
 
+    New in 0.3.0: Added PGP-constant
+
 ```python
 MODE_ECB = 1
 MODE_CBC = 2
 MODE_CFB = 3
+MODE_PGP = 4
 MODE_OFB = 5
 MODE_CTR = 6
 
