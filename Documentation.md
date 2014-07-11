@@ -21,6 +21,7 @@ _function_ **new**(key, **kwargs):
 
     **Warning**: In future versions, the counter can return a **string** or a **number**
   - _endian_ - **on of the strings "@", "=", "<", ">"** or **"!"**, look in the _[struct documentation](https://docs.python.org/2/library/struct.html#byte-order-size-and-alignment)_ for details, (default **"!"** or **">"** (network/big endian)).
+  - _rounds_ - **int** or **long**, rounds for the cipher; more rounds = more security = more slowness; 2 rounds = 1 cycle
 
 
 ## The XTECipher object
