@@ -42,14 +42,14 @@ _class_ **XTEACipher**(object):
 
  _function_ **encrypt**(self, data):
 
-  Encrpyts _text_ with given mode and key. **Modes with initialisation vector will reset, if you recall the function!**
+  Encrpyts _data_. **Modes with initialisation vector will reset, if you recall the function!**
   - _text_ - **string**, the text to encrypt. It must have a fixed size (e.g. a multiple of 8 in length)
 
 -----------------------------------------------
  
  _function_ **decrypt**(self, data):
 
-  Decrypts _text_ with given mode and key. **Modes with initialisation vector will reset, if you recall the function!**
+  Decrypts _data_. **Modes with initialisation vector will reset, if you recall the function!**
   - _text_ - **string**, the text to decrypt. It must have a fixed size (e.g. a multiple of 8 in length)
 
 
