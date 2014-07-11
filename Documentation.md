@@ -3,6 +3,14 @@ XTEA documentation
 
 This is the documentation for xtea in python.
 
+---------
+|Content|
+---------
+|[Functions](#Functions)|
+-------------
+
+## Functions
+
     New in 0.3.0: Added CFB-mode
 
 _function_ **new**(key, **kwargs):
