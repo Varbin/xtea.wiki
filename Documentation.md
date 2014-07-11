@@ -3,14 +3,14 @@ XTEA documentation
 
 This is the documentation for xtea in python.
 
-----------------------------------------
-|Content                               |
-----------------------------------------
-|[1. Functions](#functions)            |
-|[2. The XTEACipher object](#functions)|
-|[3. Helper functions](#functions)     |
-|[4. Constants](#constants)            |
-----------------------------------------
+----------------------------------------------------
+|Content                                           |
+----------------------------------------------------
+|[1. Functions](#functions)                        |
+|[2. The XTEACipher object](#the-xteacipher-object)|
+|[3. Helper functions](#helper-functions)          |
+|[4. Constants](#constants)                        |
+----------------------------------------------------
 
 ## Functions
 
