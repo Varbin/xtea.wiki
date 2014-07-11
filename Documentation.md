@@ -25,17 +25,26 @@ _function_ **new**(key, **kwargs):
 
 ## The XTECipher object
 
-_class_ **XTEACipher**
- - The cipher object
- 
+_class_ **XTEACipher**(object):
+
+    The cipher object
+
+ - block_size = 8
+
+-----------------------------------------------
+
  _function_ **__init__**(self, key, **kwargs):
 
   Alternative constructor, same as **__new__**
+
+-----------------------------------------------
 
  _function_ **encrypt**(self, data):
 
   Encrpyts _text_ with given mode and key. **Modes with initialisation vector will reset, if you recall the function!**
   - _text_ - **string**, the text to encrypt. It must have a fixed size (e.g. a multiple of 8 in length)
+
+-----------------------------------------------
  
  _function_ **decrypt**(self, data):
 
@@ -43,19 +52,36 @@ _class_ **XTEACipher**
   - _text_ - **string**, the text to decrypt. It must have a fixed size (e.g. a multiple of 8 in length)
 
 
-## Regular helper functions
+## Helper functions
 
-_function_ **xor_strings**:
+_function_ **xor_strings**(s, t):
 
  Xor to strings together.
  - _s_, _t_ - **strings** with same length
 
-_function_ **stringToLong**:
+-----------------------------------------------
+
+_function_ **stringToLong**(s):
 
  Convert a string(with more then an char) into a long.
  - _s_ - **strings**
 
-_function_ **longToString**:
+-----------------------------------------------
+
+_function_ **longToString**(n):
 
  Convert a long into a string.
  - _n_ - **int** or **long**, not every number works
+
+## Constants
+
+```python
+MODE_ECB = 1
+MODE_CBC = 2
+MODE_CFB = 3
+MODE_OFB = 5
+MODE_CTR = 6
+
+block_size = 64
+key_size = 128
+```
