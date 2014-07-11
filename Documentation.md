@@ -87,6 +87,16 @@ _function_ **longToString**(n):
  Convert a long into a string.
  - _n_ - **int** or **long**, not every number works
 
+-----------------------------------------------
+
+_function_ **_test**():
+
+ xtea-module self-test. Example result (CTR **will** fail):
+
+|ECB|CBC|OFB|CTR|
+|---|---|---|---|
+| 00| 00| 00| 08|
+
 ## Constants
 
     New in 0.3.0: Added PGP-constant
