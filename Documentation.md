@@ -3,6 +3,8 @@ XTEA 0.2.1 documentation
 
 This is the documentation for xtea 0.2.1.
 
+    New in 0.3.0: Added CFB-mode
+
 _function_ **new**(key, **kwargs):
 
     Constructor for an "XTEACipher" object
@@ -11,7 +13,7 @@ _function_ **new**(key, **kwargs):
   - _MODE_ - **int** or **long**, must be one of the following (default **1**):
     - 1 (ECB)
     - 2 (CBC)
-    - 3 (CFB) - Not supported yet
+    - 3 (CFB)
     - 5 (OFB)
     - 6 (CTR) - Buggy
     
