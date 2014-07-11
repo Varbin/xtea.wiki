@@ -19,8 +19,7 @@ Example:
     >>> text == x.decrypt(c)
     True
 
-You find the documentation `here`__.
-__https://github.com/Varbin/xtea/wiki/Documentation
+You find the documentation at https://github.com/Varbin/xtea/wiki/Documentation
 
 Note
 ====
