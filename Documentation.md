@@ -1,7 +1,7 @@
-XTEA 0.2.1 documentation
+XTEA documentation
 ========================
 
-This is the documentation for xtea 0.2.1.
+This is the documentation for xtea in python.
 
     New in 0.3.0: Added CFB-mode
 
