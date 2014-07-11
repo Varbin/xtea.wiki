@@ -1,5 +1,5 @@
-XTEA 0.2.1 Documentation
-==================
+XTEA 0.2.1 documentation
+========================
 
 This is the documentation for xtea 0.2.1.
 
@@ -8,15 +8,54 @@ _function_ **new**(key, **kwargs):
     Constructor for an "XTEACipher" object
  - _key_ - a **string**, must have a length of 8 (128-bits)
  - _Optional parameters:_
-  - _MODE_ - **int**, must be one of the following (default **1**):
+  - _MODE_ - **int** or **long**, must be one of the following (default **1**):
     - 1 (ECB)
     - 2 (CBC)
     - 3 (CFB) - Not supported yet
     - 4 (OFB)
-    - 5 (PGP) - Not supported
     - 6 (CTR) - Buggy
+    
+    Number 5 is the OpenPGP format, it is not used (see more at [PEP 272](
   - _IV_ - **string**, must have a length of one block (8), needed with CBC and CFB, optional with OFB, if not given in CBC/CFB, raises a value error
-  - _counter_ - **callable function/object**, the counter function for CTR, must return a **number**
+  - _counter_ - **callable function/object**, the counter function for CTR, must return a _number_ (**int** or **long**
 
     **Warning**: In future versions, the counter can return a **string** or a **number**
-  - _endian_ - **on of the following strings: "@", "=", "<", ">", "!"**, look in the _struct_ documentation for details, default **"!"** or **">"** (network/big endian).
+  - _endian_ - **on of the strings "@", "=", "<", ">"** or **"!"**, look in the _[struct documentation](https://docs.python.org/2/library/struct.html#byte-order-size-and-alignment)_ for details, (default **"!"** or **">"** (network/big endian)).
+
+
+## The XTECipher object
+
+_class_ **XTEACipher**
+ - The cipher object
+ 
+ _function_ **__init__**(self, key, **kwargs):
+
+  Alternative constructor, same as **__new__**
+
+ _function_ **encrypt**(self, data):
+
+  Encrpyts _text_ with given mode and key. **Modes with initialisation vector will reset, if you recall the function!**
+  - _text_ - **string**, the text to encrypt. It must have a fixed size (e.g. a multiple of 8 in length)
+ 
+ _function_ **decrypt**(self, data):
+
+  Decrypts _text_ with given mode and key. **Modes with initialisation vector will reset, if you recall the function!**
+  - _text_ - **string**, the text to decrypt. It must have a fixed size (e.g. a multiple of 8 in length)
+
+
+## Regular helper functions
+
+_function_ **xor_strings**:
+
+ Xor to strings together.
+ - _s_, _t_ - **strings** with same length
+
+_function_ **stringToLong**:
+
+ Convert a string(with more then an char) into a long.
+ - _s_ - **strings**
+
+_function_ **longToString**:
+
+ Convert a long into a string.
+ - _n_ - **int** or **long**, not every number works
