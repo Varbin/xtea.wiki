@@ -118,7 +118,7 @@ _function_ **digest**(self):
 
 -----------------------------------------------
   
-_function_ **update**(self, string):
+_function_ **hexdigest**(self):
  
   Like _digest()_ except the digest is returned as a string object of double length, containing only hexadecimal digits. This may be used to exchange the value safely in email or other non-binary 
 
