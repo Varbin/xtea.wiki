@@ -1,5 +1,5 @@
 ==================
-XTEA Documentation
+XTEA in Python
 ==================
 
 XTEA-Cipher in Python (eXtended Tiny Encryption Algorithm)
