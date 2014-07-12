@@ -109,8 +109,8 @@ MODE_PGP = 4
 MODE_OFB = 5
 MODE_CTR = 6
 
-#Unofficial modes
-MODE_CCM = 8
+MODE_CCM = 8 # Unofficial
+
 
 block_size = 64
 key_size = 128
