@@ -1,7 +1,7 @@
 XTEA documentation
 ========================
 
-This is the documentation for xtea in python.
+This is the documentation of the encryption part of xtea in python.
 
 ----------------------------------------------------
 |Content                                           |
