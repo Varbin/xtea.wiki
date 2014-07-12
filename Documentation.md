@@ -15,6 +15,7 @@ This is the documentation for xtea in python.
 ## Functions
 
     New in 0.3.0: Added CFB-mode
+    New in 0.4.0: Added CMAC & CCM
 
 _function_ **new**(key, **kwargs):
 
@@ -32,7 +33,7 @@ _function_ **new**(key, **kwargs):
   - _IV_ - **string**, must have a length of one block (8), needed with CBC and CFB, optional with OFB, if not given in CBC/CFB, raises a value error
   - _counter_ - **callable function/object**, the counter function for CTR, must return a _number_ (**int** or **long**
 
-    **Warning**: In future versions, the counter can return a **string** or a **number**
+    **Warning**: In future versions (0.4.1+), the counter must return a **string**
   - _endian_ - **on of the strings "@", "=", "<", ">"** or **"!"**, look in the _[struct documentation](https://docs.python.org/2/library/struct.html#byte-order-size-and-alignment)_ for details, (default is **"!"**, its the same as **">"** (network/big endian)).
   - _rounds_ - **int** or **long**, rounds for the cipher; more rounds = more security = more slowness; 2 rounds = 1 cycle
 
