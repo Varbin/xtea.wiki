@@ -16,7 +16,7 @@ This is the documentation of the encryption part of xtea in python.
 ## Functions
 
     New in 0.3.0: Added CFB-mode
-    New in 0.4.0: Added CMAC
+    New in 0.4.0: Added CBC-MAC
     New in 0.4.0: Added bugless and PEP-like CTR
 
 _function_ **new**(key, **kwargs):
